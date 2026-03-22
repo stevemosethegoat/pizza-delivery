@@ -1,2 +1,2 @@
-# pizza-delivery
+# python-learning
 pizza delivery calculator
